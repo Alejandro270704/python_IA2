@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "nombre": "david",
+        "apellido": "dm",
+        "telefono": 12121,
+        "direccion": "2222",
+        "tipo": "Residente"
+    },
+    {
+        "id": 2,
+        "nombre": "alejandro",
+        "apellido": "sanchez",
+        "telefono": 3023914761,
+        "direccion": "cra12 ",
+        "tipo": "Administrador"
+    }
+]

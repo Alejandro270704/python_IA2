@@ -1,0 +1,13 @@
+[
+    {
+        "id": 1,
+        "nombre": "cuchillo",
+        "categoria": {
+            "id": 1,
+            "categoria": "cocina"
+        },
+        "cantidad": 20,
+        "estado": "Activo",
+        "precio": 5000
+    }
+]
